@@ -1,8 +1,8 @@
-# LogPass Project Overview
+# Distinx Project Overview
 
 ## What This Project Is
 
-LogPass is a log parsing and anomaly detection project for distributed HDFS logs. It takes raw logs, reconstructs them into structured templates, and then applies a statistical anomaly detector that is designed for concurrent systems rather than sequential ones.
+Distinx is a log parsing and anomaly detection project for distributed HDFS logs. It takes raw logs, reconstructs them into structured templates, and then applies a statistical anomaly detector that is designed for concurrent systems rather than sequential ones.
 
 The project has two main halves:
 
@@ -109,12 +109,9 @@ For anomaly finding, the framework still needs a separate evaluation on a labele
 
 ## Why The Project Matters
 
-This project is not just a demo. It is a dissertation-ready pipeline for a real distributed-system problem.
-
 - The parser explains how structure is extracted from noisy logs.
 - The detector explains how anomalies are found without assuming sequential causality.
 - The semantic layer explains why some rare events matter more than others.
-- The output files provide evidence that can be used in reports, experiments, and thesis chapters.
 
 ## Repository Map
 
@@ -127,7 +124,7 @@ This project is not just a demo. It is a dissertation-ready pipeline for a real 
 
 ## Short Summary
 
-LogPass is a two-stage pipeline for concurrent log analysis: first it compresses raw logs into structured templates, then it scores those templates for anomaly and business risk. Its main strength is that it keeps exact Log ID traceability while reducing false positives and preserving interpretability.
+Distinx is a two-stage pipeline for concurrent log analysis: first it compresses raw logs into structured templates, then it scores those templates for anomaly and business risk. Its main strength is that it keeps exact Log ID traceability while reducing false positives and preserving interpretability.
 
 The LogHub_2k 2k benchmark family validates the parser stage. It does not, by itself, prove the anomaly-finding objective.
 
