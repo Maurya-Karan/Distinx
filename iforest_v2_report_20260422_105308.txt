@@ -1,0 +1,83 @@
+====================================================================================================
+ISOLATION FOREST ANOMALY DETECTION REPORT (v2)
+====================================================================================================
+Generated At      : 2026-04-22T10:53:08.600335
+Total Events      : 2,000
+Anomaly Threshold : 0.9481
+Anomalies Detected: 23
+Unique Templates  : 6
+
+Severity Distribution
+----------------------------------------------------------------------------------------------------
+CRITICAL (>= 1.50): 2
+HIGH     (>= 1.00): 5
+MEDIUM   (>= 0.30): 11
+LOW      (<  0.30): 5
+
+Top 6 Templates by Maximum Composite Risk
+----------------------------------------------------------------------------------------------------
+RANK  TEMPLATE  SEVERITY    MAX_RISK    AVG_ML      AVG_STR     COUNT   PATTERN_PREVIEW
+----------------------------------------------------------------------------------------------------
+1     14        CRITICAL    1.9746      0.9873      2.00        1       dfs.DataNode: <*> Starting thread to transfer block
+2     6         CRITICAL    1.9000      0.9500      2.00        1       dfs.FSNamesystem: BLOCK* ask <*> to <*> <*>
+3     12        HIGH        1.0930      0.7287      1.50        5       dfs.DataBlockScanner: Verification succeeded for <*>
+4     9         MEDIUM      0.4386      0.2924      1.50        5       dfs.DataNode$DataXceiver: <*> Served block <*> to <*>
+5     10        MEDIUM      0.4386      0.2924      1.50        6       dfs.DataNode$DataXceiver: <*> exception while serving <*> to
+6     4         LOW         0.1613      0.1546      1.00        5       dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: <*> <*>
+
+Detailed Template Breakdown
+----------------------------------------------------------------------------------------------------
+1. Template 14
+   Severity     : CRITICAL
+   Pattern      : dfs.DataNode: <*> Starting thread to transfer block <*> to <*>
+   Occurrences  : 1
+   Max Risk     : 1.9746
+   Avg ML Score : 0.9873
+   Avg Structural: 2.0000
+   Top Log IDs  : 912
+
+2. Template 6
+   Severity     : CRITICAL
+   Pattern      : dfs.FSNamesystem: BLOCK* ask <*> to <*> <*> <*> <*> <*> <*> <*> <*> <*> <*>
+   Occurrences  : 1
+   Max Risk     : 1.9000
+   Avg ML Score : 0.9500
+   Avg Structural: 2.0000
+   Top Log IDs  : 928
+
+3. Template 12
+   Severity     : HIGH
+   Pattern      : dfs.DataBlockScanner: Verification succeeded for <*>
+   Occurrences  : 5
+   Max Risk     : 1.0930
+   Avg ML Score : 0.7287
+   Avg Structural: 1.5000
+   Top Log IDs  : 755, 781, 790, 796, 797
+
+4. Template 9
+   Severity     : MEDIUM
+   Pattern      : dfs.DataNode$DataXceiver: <*> Served block <*> to <*>
+   Occurrences  : 5
+   Max Risk     : 0.4386
+   Avg ML Score : 0.2924
+   Avg Structural: 1.5000
+   Top Log IDs  : 785, 786, 789, 792, 794
+
+5. Template 10
+   Severity     : MEDIUM
+   Pattern      : dfs.DataNode$DataXceiver: <*> exception while serving <*> to <*>
+   Occurrences  : 6
+   Max Risk     : 0.4386
+   Avg ML Score : 0.2924
+   Avg Structural: 1.5000
+   Top Log IDs  : 787, 788, 791, 793, 795, ... (+1)
+
+6. Template 4
+   Severity     : LOW
+   Pattern      : dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: <*> <*>
+   Occurrences  : 5
+   Max Risk     : 0.1613
+   Avg ML Score : 0.1546
+   Avg Structural: 1.0000
+   Top Log IDs  : 752, 759, 768, 769, 930
+

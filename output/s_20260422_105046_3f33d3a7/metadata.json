@@ -1,0 +1,11 @@
+{
+  "session_id": "3f33d3a7",
+  "timestamp": "2026-04-22T10:50:46.0251845+05:30",
+  "input_file": "testdata/HDFS_2k.log",
+  "total_logs": 2000,
+  "template_count": 16,
+  "merged_count": 14,
+  "reduction_rate_percent": 12.5,
+  "merge_threshold": 0.7,
+  "duration_ms": 68
+}

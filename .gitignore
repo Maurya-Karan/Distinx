@@ -1,0 +1,6 @@
+/diagrams
+/evaluation
+/testdata/HDFS_1M.log
+/testdata/HDFS.log
+/testdata/HDFS10k.log
+logpass.exe

@@ -1,0 +1,268 @@
+[
+  {
+    "template_id": 14,
+    "pattern": [
+      "dfs.DataNode:",
+      "<*>",
+      "Starting",
+      "thread",
+      "to",
+      "transfer",
+      "block",
+      "<*>",
+      "to",
+      "<*>"
+    ],
+    "total_anomalous_occurrences": 1,
+    "statistics": {
+      "max_composite_risk": 1.9746,
+      "avg_ml_score": 0.9873,
+      "avg_structural_weight": 2.0
+    },
+    "log_details": [
+      {
+        "log_id": 912,
+        "ml_score": 0.9873,
+        "structural_weight": 2.0,
+        "composite_risk": 1.9746
+      }
+    ]
+  },
+  {
+    "template_id": 6,
+    "pattern": [
+      "dfs.FSNamesystem:",
+      "BLOCK*",
+      "ask",
+      "<*>",
+      "to",
+      "<*>",
+      "<*>",
+      "<*>",
+      "<*>",
+      "<*>",
+      "<*>",
+      "<*>",
+      "<*>",
+      "<*>",
+      "<*>"
+    ],
+    "total_anomalous_occurrences": 1,
+    "statistics": {
+      "max_composite_risk": 1.9,
+      "avg_ml_score": 0.95,
+      "avg_structural_weight": 2.0
+    },
+    "log_details": [
+      {
+        "log_id": 928,
+        "ml_score": 0.95,
+        "structural_weight": 2.0,
+        "composite_risk": 1.9
+      }
+    ]
+  },
+  {
+    "template_id": 12,
+    "pattern": [
+      "dfs.DataBlockScanner:",
+      "Verification",
+      "succeeded",
+      "for",
+      "<*>"
+    ],
+    "total_anomalous_occurrences": 5,
+    "statistics": {
+      "max_composite_risk": 1.093,
+      "avg_ml_score": 0.7287,
+      "avg_structural_weight": 1.5
+    },
+    "log_details": [
+      {
+        "log_id": 755,
+        "ml_score": 0.7287,
+        "structural_weight": 1.5,
+        "composite_risk": 1.093
+      },
+      {
+        "log_id": 781,
+        "ml_score": 0.7287,
+        "structural_weight": 1.5,
+        "composite_risk": 1.093
+      },
+      {
+        "log_id": 790,
+        "ml_score": 0.7287,
+        "structural_weight": 1.5,
+        "composite_risk": 1.093
+      },
+      {
+        "log_id": 796,
+        "ml_score": 0.7287,
+        "structural_weight": 1.5,
+        "composite_risk": 1.093
+      },
+      {
+        "log_id": 797,
+        "ml_score": 0.7287,
+        "structural_weight": 1.5,
+        "composite_risk": 1.093
+      }
+    ]
+  },
+  {
+    "template_id": 9,
+    "pattern": [
+      "dfs.DataNode$DataXceiver:",
+      "<*>",
+      "Served",
+      "block",
+      "<*>",
+      "to",
+      "<*>"
+    ],
+    "total_anomalous_occurrences": 5,
+    "statistics": {
+      "max_composite_risk": 0.4386,
+      "avg_ml_score": 0.2924,
+      "avg_structural_weight": 1.5
+    },
+    "log_details": [
+      {
+        "log_id": 785,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      },
+      {
+        "log_id": 786,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      },
+      {
+        "log_id": 789,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      },
+      {
+        "log_id": 792,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      },
+      {
+        "log_id": 794,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      }
+    ]
+  },
+  {
+    "template_id": 10,
+    "pattern": [
+      "dfs.DataNode$DataXceiver:",
+      "<*>",
+      "exception",
+      "while",
+      "serving",
+      "<*>",
+      "to",
+      "<*>"
+    ],
+    "total_anomalous_occurrences": 6,
+    "statistics": {
+      "max_composite_risk": 0.4386,
+      "avg_ml_score": 0.2924,
+      "avg_structural_weight": 1.5
+    },
+    "log_details": [
+      {
+        "log_id": 787,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      },
+      {
+        "log_id": 788,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      },
+      {
+        "log_id": 791,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      },
+      {
+        "log_id": 793,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      },
+      {
+        "log_id": 795,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      },
+      {
+        "log_id": 798,
+        "ml_score": 0.2924,
+        "structural_weight": 1.5,
+        "composite_risk": 0.4386
+      }
+    ]
+  },
+  {
+    "template_id": 4,
+    "pattern": [
+      "dfs.FSNamesystem:",
+      "BLOCK*",
+      "NameSystem.allocateBlock:",
+      "<*>",
+      "<*>"
+    ],
+    "total_anomalous_occurrences": 5,
+    "statistics": {
+      "max_composite_risk": 0.1613,
+      "avg_ml_score": 0.1546,
+      "avg_structural_weight": 1.0
+    },
+    "log_details": [
+      {
+        "log_id": 930,
+        "ml_score": 0.1613,
+        "structural_weight": 1.0,
+        "composite_risk": 0.1613
+      },
+      {
+        "log_id": 752,
+        "ml_score": 0.153,
+        "structural_weight": 1.0,
+        "composite_risk": 0.153
+      },
+      {
+        "log_id": 759,
+        "ml_score": 0.153,
+        "structural_weight": 1.0,
+        "composite_risk": 0.153
+      },
+      {
+        "log_id": 768,
+        "ml_score": 0.153,
+        "structural_weight": 1.0,
+        "composite_risk": 0.153
+      },
+      {
+        "log_id": 769,
+        "ml_score": 0.153,
+        "structural_weight": 1.0,
+        "composite_risk": 0.153
+      }
+    ]
+  }
+]

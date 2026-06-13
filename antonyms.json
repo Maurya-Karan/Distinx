@@ -1,0 +1,215 @@
+{
+    "positive": {
+        "success": [
+            "failure",
+            "error",
+            "fail"
+        ],
+        "successful": [
+            "failed"
+        ],
+        "succeeded": [
+            "failed"
+        ],
+        "start": [
+            "stop",
+            "end",
+            "terminate"
+        ],
+        "started": [
+            "stopped"
+        ],
+        "begin": [
+            "end",
+            "finish",
+            "terminate"
+        ],
+        "open": [
+            "close",
+            "closed"
+        ],
+        "opened": [
+            "closed"
+        ],
+        "connect": [
+            "disconnect"
+        ],
+        "connected": [
+            "disconnected"
+        ],
+        "login": [
+            "logout"
+        ],
+        "up": [
+            "down"
+        ],
+        "on": [
+            "off"
+        ],
+        "enable": [
+            "disable"
+        ],
+        "enabled": [
+            "disabled"
+        ],
+        "create": [
+            "delete",
+            "remove"
+        ],
+        "created": [
+            "deleted"
+        ],
+        "add": [
+            "remove",
+            "delete"
+        ],
+        "insert": [
+            "delete"
+        ],
+        "true": [
+            "false"
+        ],
+        "yes": [
+            "no"
+        ],
+        "accept": [
+            "reject",
+            "deny"
+        ],
+        "allow": [
+            "deny",
+            "block"
+        ],
+        "granted": [
+            "denied"
+        ],
+        "online": [
+            "offline"
+        ],
+        "active": [
+            "inactive"
+        ],
+        "running": [
+            "stopped"
+        ],
+        "available": [
+            "unavailable"
+        ],
+        "established": [
+            "terminated"
+        ]
+    },
+    "negative": {
+        "failure": [
+            "success"
+        ],
+        "fail": [
+            "succeed"
+        ],
+        "failed": [
+            "succeeded",
+            "success"
+        ],
+        "error": [
+            "success"
+        ],
+        "stop": [
+            "start",
+            "begin"
+        ],
+        "stopped": [
+            "started",
+            "running"
+        ],
+        "end": [
+            "start",
+            "begin"
+        ],
+        "terminate": [
+            "start",
+            "begin"
+        ],
+        "close": [
+            "open"
+        ],
+        "closed": [
+            "open",
+            "opened"
+        ],
+        "disconnect": [
+            "connect"
+        ],
+        "disconnected": [
+            "connected"
+        ],
+        "logout": [
+            "login"
+        ],
+        "down": [
+            "up"
+        ],
+        "off": [
+            "on"
+        ],
+        "disable": [
+            "enable"
+        ],
+        "disabled": [
+            "enabled"
+        ],
+        "delete": [
+            "create",
+            "add"
+        ],
+        "deleted": [
+            "created"
+        ],
+        "remove": [
+            "add",
+            "insert"
+        ],
+        "false": [
+            "true"
+        ],
+        "no": [
+            "yes"
+        ],
+        "reject": [
+            "accept"
+        ],
+        "deny": [
+            "accept",
+            "allow"
+        ],
+        "denied": [
+            "granted"
+        ],
+        "block": [
+            "allow"
+        ],
+        "offline": [
+            "online"
+        ],
+        "inactive": [
+            "active"
+        ],
+        "unavailable": [
+            "available"
+        ],
+        "timeout": [
+            "success"
+        ],
+        "exception": [
+            "success"
+        ],
+        "refused": [
+            "accepted"
+        ],
+        "rejected": [
+            "accepted"
+        ],
+        "warning": [
+            "success"
+        ]
+    }
+}
