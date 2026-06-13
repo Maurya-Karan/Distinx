@@ -1,8 +1,8 @@
-# LogPass Technical Deep Dive
+# Distinx Technical Deep Dive
 
 ## 1. System Architecture
 
-LogPass is built around a parser-plus-detector architecture.
+Distinx is built around a parser-plus-detector architecture.
 
 - The parser in Go reconstructs structure from raw logs and groups them into templates.
 - The ForestModel in Python analyzes those templates as a statistical stream.
